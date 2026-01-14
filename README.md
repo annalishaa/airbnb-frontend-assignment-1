@@ -1,29 +1,43 @@
-# Next.js + Tailwind CSS Example
+# Airbnb-Style Property Listing – Frontend Assignment
 
-This example shows how to use [Tailwind CSS](https://tailwindcss.com/) [(v2.2)](https://blog.tailwindcss.com/tailwindcss-2-2) with Next.js. It follows the steps outlined in the official [Tailwind docs](https://tailwindcss.com/docs/guides/nextjs).
+This project is built as part of the **Frontend Developer selection process at Exelon Circuits**.
 
-It uses the new [`Just-in-Time Mode`](https://tailwindcss.com/docs/just-in-time-mode) for Tailwind CSS.
+It recreates an Airbnb-style property listing experience using **static data**, focusing on clean UI, responsive design, and smooth interactions.
 
-## Preview
+---
 
-Preview the example live on [StackBlitz](http://stackblitz.com/):
+## 🔗 Live Demo
+https://airbnb-frontend-assignment-1.vercel.app/
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/vercel/next.js/tree/canary/examples/with-tailwindcss)
+---
 
-## Deploy your own
+## 💻 Source Code
+https://github.com/annalishaa/airbnb-frontend-assignment-1
 
-Deploy the example using [Vercel](https://vercel.com?utm_source=github&utm_medium=readme&utm_campaign=next-example):
+---
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/git/external?repository-url=https://github.com/vercel/next.js/tree/canary/examples/with-tailwindcss&project-name=with-tailwindcss&repository-name=with-tailwindcss)
+## ✨ Features
+- Airbnb-style property listing grid
+- Property cards showing image, price, rating, and location
+- Clickable cards opening a detailed modal
+- Modal with multiple images and property information
+- Scroll lock when modal is open
+- Fully responsive design (desktop, tablet, mobile)
+- Clean and reusable React components
+- Static data only (no APIs, no backend)
 
-## How to use
+---
 
-Execute [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app) with [npm](https://docs.npmjs.com/cli/init) or [Yarn](https://yarnpkg.com/lang/en/docs/cli/create/) to bootstrap the example:
+## 🛠 Tech Stack
+- Next.js
+- React
+- Tailwind CSS
+- JavaScript (ES6+)
 
-```bash
-npx create-next-app --example with-tailwindcss with-tailwindcss-app
-# or
-yarn create next-app --example with-tailwindcss with-tailwindcss-app
-```
+---
 
-Deploy it to the cloud with [Vercel](https://vercel.com/new?utm_source=github&utm_medium=readme&utm_campaign=next-example) ([Documentation](https://nextjs.org/docs/deployment)).
+## 📌 Notes
+- No authentication
+- No booking or payment functionality
+- No external APIs
+- Built to closely resemble Airbnb’s layout and interaction patterns
