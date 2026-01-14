@@ -1,8 +1,7 @@
-# Airbnb-Style Property Listing – Frontend Assignment
+This project is built using **React and Next.js** as part of the **Frontend Developer selection process at Exelon Circuits**.
 
-This project is built as part of the **Frontend Developer selection process at Exelon Circuits**.
+It recreates an Airbnb-style property listing experience with **static data**, focusing on clean UI, component-based architecture, responsive design, and smooth user interactions.
 
-It recreates an Airbnb-style property listing experience using **static data**, focusing on clean UI, responsive design, and smooth interactions.
 
 ---
 
