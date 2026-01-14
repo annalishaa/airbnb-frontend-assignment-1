@@ -1,0 +1,27 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@badrap/bar-of-progress": "^0.2.2",
+    "@heroicons/react": "^1.0.6",
+    "@react-hook/media-query": "^1.1.1",
+    "date-fns": "^2.30.0",
+    "feather-icons": "^4.29.1",
+    "geolib": "^3.3.4",
+    "next": "^16.1.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-date-range": "^1.4.0",
+    "styled-components": "^6.1.8",
+    "tailwind-scrollbar-hide": "^1.1.7"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.17",
+    "postcss": "^8.4.33",
+    "tailwindcss": "^3.4.1"
+  }
+}
